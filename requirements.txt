@@ -1,0 +1,6 @@
+streamlit
+scapy
+pandas
+nest_asyncio
+altair
+
